@@ -1,0 +1,7 @@
+# Interface definition for thorn TestOutput2D
+implements: TestOutput2D
+
+USES INCLUDE HEADER: loop_device.hxx
+
+CCTK_REAL gfv TYPE=gf CENTERING={vvv} TAGS="checkpoint='yes'" "vertex-center gf"
+CCTK_REAL gfc TYPE=gf CENTERING={ccc} TAGS="checkpoint='yes'" "cell-center gf"

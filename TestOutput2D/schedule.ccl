@@ -1,0 +1,11 @@
+# Schedule definitions for thorn TestOutput2D
+
+STORAGE: gfv gfc
+
+SCHEDULE TestOutput2D_Init AT INITIAL
+{
+  LANG: C
+  WRITES: gfv(interior) gfc(interior)
+  SYNC: gfv
+  SYNC: gfc
+} "initialize test grid functions"
